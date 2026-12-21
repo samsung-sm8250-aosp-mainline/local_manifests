@@ -46,7 +46,7 @@
   <!-- Telephony -->
   <project path="external/dbus" name="android_external_dbus" remote="vlw" />
   <project path="external/ModemManager" name="android_external_ModemManager" remote="vlw" />
-  <project path="hardware/mainline/mm-radio" name="android_hardware_mainline_mm-radio" remote="vlw" />
+  <project path="hardware/mainline/mm-radio" name="android_hardware_mainline_mm-radio" remote="Mainline" />
 
   <!-- Thermal -->
   <project path="hardware/linaro/libpm" name="LineageOS/android_hardware_linaro_libpm" remote="github" revision="lineage-24.0" />
