@@ -11,6 +11,10 @@
           fetch="https://github.com/vlw"
           revision="lineage-24.0" />
 
+  <remote name="samsung-sm8250"
+          fetch="https://github.com/samsung-sm8250-aosp-mainline"
+          revision="lineage-24.0" />
+
   <!-- Core mainline -->
   <project path="device/mainline/common" name="android_device_mainline_common" groups="mainline" remote="Mainline" />
   <project path="hardware/mainline/common" name="android_hardware_mainline_common" groups="mainline" remote="Mainline" />
@@ -52,7 +56,7 @@
   <project path="hardware/linaro/libpm" name="LineageOS/android_hardware_linaro_libpm" remote="github" revision="lineage-24.0" />
 
   <!-- Device -->
-  <project path="device/mainline/qcom-common" name="vanadium-oss/sm8250/samsung/r8q/Mainline/AOSP/android_device_mainline_qcom-common" remote="vanadium-gitlab" revision="lineage-24.0" />
+  <project path="device/mainline/qcom-common" name="android_device_mainline_qcom-common" remote="samsung-sm8250" />
   <project path="device/samsung/r8q" name="vanadium-oss/sm8250/samsung/r8q/Mainline/AOSP/android_device_samsung_r8q" remote="vanadium-gitlab" revision="lineage-24.0" />
   <project path="kernel/mainline/sm8250" name="vanadium-oss/sm8250/mainline/linux" remote="vanadium-gitlab" revision="vanadium/mainline" />
   <project path="vendor/samsung/r8q-firmware" name="vanadium-oss/sm8250/samsung/r8q/Mainline/AOSP/android_vendor_samsung_r8q-firmware" remote="vanadium-gitlab" revision="lineage-24.0" />
