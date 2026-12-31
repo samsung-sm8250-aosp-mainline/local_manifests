@@ -57,6 +57,11 @@
   <project path="hardware/linaro/libpm" name="android_hardware_linaro_libpm" remote="samsung-sm8250" />
 
   <!-- LineageOS repositories with our changes -->
+  <remove-project name="LineageOS/android_external_chromium-webview_patches" />
+  <project path="external/chromium-webview/patches" name="android_external_chromium-webview_patches" groups="pdk" remote="samsung-sm8250" >
+    <linkfile src="os_pickup.bp" dest="external/chromium-webview/Android.bp" />
+    <linkfile src="README" dest="external/chromium-webview/README" />
+  </project>
   <remove-project name="LineageOS/android_external_v4l2_codec2" />
   <project path="external/v4l2_codec2" name="android_external_v4l2_codec2" groups="pdk" remote="samsung-sm8250" />
   <remove-project name="LineageOS/android_frameworks_base" />
